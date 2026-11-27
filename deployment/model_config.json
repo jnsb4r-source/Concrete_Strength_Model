@@ -1,0 +1,58 @@
+{
+  "model_version": "concrete-strength-1.0.0",
+  "model_file": "concrete_pipeline.pkl",
+  "model_sha256": "a7d005b9e37d54a2c5431d8277f96b6edbff072606bb19c8467984aa97926894",
+  "created_at": "2026-11-27T15:13:28",
+  "data_version": "concrete_v1_20261127_151254",
+  "algorithm": "HistGradientBoosting",
+  "target_transform": null,
+  "target_scale": 1,
+  "bias_factor": 1.0,
+  "interval_pct": 0.18,
+  "interval_coverage": 0.8,
+  "valid_ranges": {
+    "cement": [
+      102.0,
+      540.0
+    ],
+    "blast_furnace_slag": [
+      0.0,
+      359.4
+    ],
+    "fly_ash": [
+      0.0,
+      200.1
+    ],
+    "water": [
+      121.8,
+      246.9
+    ],
+    "superplasticizer": [
+      0.0,
+      32.2
+    ],
+    "coarse_aggregate": [
+      801.0,
+      1134.3
+    ],
+    "fine_aggregate": [
+      594.0,
+      992.6
+    ],
+    "age": [
+      1.0,
+      365.0
+    ]
+  },
+  "evaluation": {
+    "test_rmse_mpa": 4.890987878986977,
+    "test_mae_mpa": 3.30002409810366,
+    "test_r2": 0.9198130519315675,
+    "test_within_20pct": 0.8656716417910447,
+    "test_coverage": 0.8159203980099502,
+    "decision": "GO WITH CONDITIONS"
+  },
+  "conditions": [
+    "strength_band: gap in share within \u00b120% = 0.285 > 0.2"
+  ]
+}
